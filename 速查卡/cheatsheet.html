@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>MSPY5220 考场速查 A4 双面</title>
+<style>
+  @page { size: A4 portrait; margin: 5mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    font-family: "Microsoft YaHei", "微软雅黑", "等线", sans-serif;
+    font-size: 6.7pt; line-height: 1.3; color: #000;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { width: 200mm; height: 286mm; display: flex; gap: 3mm; break-after: page; }
+  .page:last-child { break-after: auto; }
+  .col { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1.4mm; }
+
+  h1 { font-size: 10.5pt; margin: 0 0 0.6mm 0; }
+  h1 span { font-weight: normal; font-size: 7.4pt; color: #444; margin-left: 2mm; }
+  h2 { font-size: 7.9pt; margin: 0; padding: 0.6mm 1.3mm; color: #fff; background: #1f3864; border-radius: 0.6mm; }
+  h2.b { background: #7a2e1e; } h2.g { background: #1e5e3a; } h2.k { background: #40306b; }
+  .box { border: 0.3mm solid #999; border-radius: 0.8mm; padding: 0.9mm 1.1mm; }
+
+  table { width: 100%; border-collapse: collapse; }
+  td, th { padding: 0.3mm 0.6mm; vertical-align: top; border-bottom: 0.15mm solid #ccc; }
+  th { background: #e8eef7; text-align: left; font-weight: 700; }
+  tr:last-child td { border-bottom: none; }
+
+  .ab td { padding: 0.1mm 0.5mm; border: none; font-size: 6.45pt; line-height: 1.2; }
+  .ab td.a { font-weight: 700; white-space: nowrap; color: #1f3864; width: 9.5mm; }
+  .kv td { font-size: 6.45pt; }
+  .kv td.k { font-weight: 700; white-space: nowrap; color: #7a2e1e; }
+  .n { font-weight: 700; }
+  .warn { color: #b00020; font-weight: 700; }
+  ul { margin: 0; padding-left: 3mm; }
+  li { margin: 0.1mm 0; }
+  .ft { margin-top: auto; font-size: 6pt; color: #666; text-align: right; }
+</style>
+</head>
+<body>
+
+<!-- ===================== 正面 ===================== -->
+<div class="page">
+  <div class="col">
+    <h1>MSPY5220 考场速查<span>正面｜认词 · 数值 · 极值</span></h1>
+
+    <div class="box">
+      <h2>1　缩写速查（A–M）</h2>
+      <table class="ab">
+        <tr><td class="a">ABF</td><td>环形明场·轻柱<span class="n">暗点</span></td></tr>
+        <tr><td class="a">ADF</td><td>环形暗场（中角）</td></tr>
+        <tr><td class="a">AFM</td><td>原子力·测<span class="n">力</span>·F(d)<span class="n">非单调</span></td></tr>
+        <tr><td class="a">ARPES</td><td>角分辨光电子·得E–k色散</td></tr>
+        <tr><td class="a">BE</td><td>结合能·<span class="n">BE↑⇒KE↓</span></td></tr>
+        <tr><td class="a">BF</td><td>明场·放透射束·衍射区暗</td></tr>
+        <tr><td class="a">BSE</td><td>背散射·<span class="n">Z衬度</span>·次表面</td></tr>
+        <tr><td class="a">CFEG</td><td>冷场·最亮ΔE最小·<span class="warn">总电流最小</span></td></tr>
+        <tr><td class="a">CL</td><td>阴极荧光·位错=<span class="n">暗点</span></td></tr>
+        <tr><td class="a">CTF</td><td>衬度传递·有零点/反号</td></tr>
+        <tr><td class="a">DOS</td><td>态密度·决定本征性质</td></tr>
+        <tr><td class="a">EBIC</td><td>束感生电流·结区/缺陷</td></tr>
+        <tr><td class="a">EBSD</td><td>菊池带·须倾斜·<span class="warn">不给未知物相</span></td></tr>
+        <tr><td class="a">EBL</td><td>电子束光刻·无掩模·写胶</td></tr>
+        <tr><td class="a">EDS</td><td>Be起·0.1wt%·<span class="warn">低Z不准</span></td></tr>
+        <tr><td class="a">EELS</td><td>能量损失·轻元素强·30–50nm</td></tr>
+        <tr><td class="a">EFTEM</td><td>能量过滤像·边后减边前</td></tr>
+        <tr><td class="a">EFM</td><td>静电力·电势/电荷/介电</td></tr>
+        <tr><td class="a">ELNES</td><td><span class="warn">近边</span>非边前·给价态</td></tr>
+        <tr><td class="a">EMA</td><td>有效介质·球形q=<span class="n">1/3</span></td></tr>
+        <tr><td class="a">ESCA</td><td>XPS旧称（Siegbahn 1981）</td></tr>
+        <tr><td class="a">ESEM</td><td>环境SEM·<span class="n">20 torr</span>·100%RH</td></tr>
+        <tr><td class="a">FCC</td><td>R²比 <span class="n">1:4/3:8/3:11/3:4</span></td></tr>
+        <tr><td class="a">FIB</td><td>离子束·浅<span class="n">100–200Å</span>·破坏性</td></tr>
+        <tr><td class="a">FTIR</td><td>Michelson+傅里叶变换</td></tr>
+        <tr><td class="a">GFIS</td><td>He/Ne·<span class="n">sub-10nm</span>·产额极低</td></tr>
+        <tr><td class="a">HAADF</td><td>高角环形暗场·<span class="n">Z^1.6–2</span></td></tr>
+        <tr><td class="a">HOMO</td><td>最高占据轨道·与LUMO差=分子隙</td></tr>
+        <tr><td class="a">HRTEM</td><td>相位衬度·离焦/厚度敏感</td></tr>
+        <tr><td class="a">IMFP</td><td>非弹性平均自由程·0.5–3nm</td></tr>
+        <tr><td class="a">IR</td><td>红外·活性=<span class="n">偶极矩变化</span></td></tr>
+        <tr><td class="a">KE</td><td>动能·XPS测KE画BE</td></tr>
+        <tr><td class="a">KK</td><td>K–K关系·<span class="warn">Cauchy不满足</span></td></tr>
+        <tr><td class="a">LDOS</td><td>局域态密度·dI/dV∝</td></tr>
+        <tr><td class="a">LED</td><td>必须<span class="n">直接带隙</span>（Si不行）</td></tr>
+        <tr><td class="a">LMIS</td><td>液态金属源·泰勒锥·Ga</td></tr>
+        <tr><td class="a">MAPI</td><td>钙钛矿·150K 1.6→1.75eV</td></tr>
+        <tr><td class="a">MFM</td><td>磁力·铁磁镀膜针尖</td></tr>
+        <tr><td class="a">MG</td><td>Maxwell–Garnett·稀薄相</td></tr>
+        <tr><td class="a">NA</td><td>数值孔径·d=0.61λ/NA</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="b">2　关键数值 · 电子束</h2>
+      <table class="kv">
+        <tr><td class="k">光学极限</td><td>0.61λ/(n sinα)；550nm/NA1.4→<span class="n">240nm</span>；实用200–250nm</td></tr>
+        <tr><td class="k">电子波长</td><td>80/100/200/300kV→<span class="n">4.176/3.701/2.508/1.969 pm</span></td></tr>
+        <tr><td class="k">TEM分辨</td><td>50pm@300kV校正｜53pm@300kV｜78pm@200kV；ptycho 39pm(2018)/&lt;20pm(2021)</td></tr>
+        <tr><td class="k">Scherzer</td><td>Δf=−1.2√(Csλ)；d=0.66(Csλ³)^¼；200kV/Cs0.5mm→<span class="n">−42nm/0.20nm</span></td></tr>
+        <tr><td class="k">相机常数</td><td>K=Rd=Lλ；200kV、L=1000mm→<span class="n">2.508 mm·nm</span>（直径先÷2）</td></tr>
+        <tr><td class="k">探针电流</td><td>Ip=(π²/4)βα²dp²；<span class="n">Ip∝α²</span>；SNR∝√t</td></tr>
+        <tr><td class="k">电子源</td><td>亮度 W·LaB₆~10⁵/肖特基10⁷/冷场10⁸–10⁹；ΔE 1.5–3.0/0.6–0.9/0.2–0.3eV；真空10⁻⁵/10⁻⁸/10⁻¹⁰mbar</td></tr>
+        <tr><td class="k">作用深度</td><td>SE&lt;10nm＜BSE数十–数百nm＜X射线~μm</td></tr>
+        <tr><td class="k">SEM分辨</td><td>1–5nm；EBSD 50nm像素；CL 300–1700nm/0.1–1.0μm</td></tr>
+        <tr><td class="k">VP vs ESEM</td><td>&lt;2 torr vs <span class="n">20 torr</span>（可100%RH）</td></tr>
+        <tr><td class="k">FIB</td><td>作用100–200Å（电子1–2μm）；Ga⁺/e⁻ 质量1.27×10⁵·动量~350×</td></tr>
+        <tr><td class="k">FIB制样</td><td><span class="n">30kV/500pA→5kV/80pA→3kV/30pA</span></td></tr>
+        <tr><td class="k">薄样</td><td>超薄切片30–70nm；EELS 30–50nm；t/Λ=ln(It/I0)</td></tr>
+        <tr><td class="k">XRD短波限</td><td>λswl=1.2398×10⁴/V(Å)；40kV→<span class="n">0.310Å</span></td></tr>
+        <tr><td class="k">X射线管</td><td>~40kV；靶Mo/Cu/Co/Cr/Fe；<span class="n">仅1%</span>转X射线</td></tr>
+        <tr><td class="k">吸收</td><td>I=I₀e^(−μl·x)；μm=Cλ³Z³；吸收边处μ<span class="n">骤降</span></td></tr>
+        <tr><td class="k">滤片</td><td>λKβ&lt;λK(滤片)&lt;λKα；Ni滤Cu Kβ；IK=Bi(V−VK)^n, n≈1.5</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="b">2b　数字 → 含义（配对题）</h2>
+      <table class="kv">
+        <tr><td class="k">0.61</td><td>Abbe/Rayleigh 常数（=1.22/2）</td></tr>
+        <tr><td class="k">240 nm</td><td>550nm、NA1.4 的光学极限（实用200–250nm）</td></tr>
+        <tr><td class="k">2.508 pm</td><td>200kV 电子波长</td></tr>
+        <tr><td class="k">2.508 mm·nm</td><td>200kV、L=1000mm 的相机常数</td></tr>
+        <tr><td class="k">50/53/78 pm</td><td>商用 STEM 分辨（300kV校正/300kV ETA/200kV ADF）</td></tr>
+        <tr><td class="k">39 pm/&lt;20 pm</td><td>ptychography 里程碑（≠商用规格）</td></tr>
+        <tr><td class="k">50 nm</td><td>EBSD 像素分辨</td></tr>
+        <tr><td class="k">Be；0.1 wt.%</td><td>EDS 起测元素；EDS 灵敏度</td></tr>
+        <tr><td class="k">1–5 nm</td><td>SIMS 取样深度</td></tr>
+        <tr><td class="k">2 / 20 torr</td><td>VP 模式 / ESEM 室压</td></tr>
+        <tr><td class="k">100–200 Å</td><td>FIB 作用深度（电子 1–2μm）</td></tr>
+        <tr><td class="k">300–1700 nm</td><td>CL 光谱范围（成像0.1–1.0μm）</td></tr>
+        <tr><td class="k">0.310 Å</td><td>40kV 的短波限</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="box">
+      <h2>1'　缩写速查（N–Z）</h2>
+      <table class="ab">
+        <tr><td class="a">PEM</td><td>光弹调制·椭偏第三构型</td></tr>
+        <tr><td class="a">PFIB</td><td>Xe·大块快·<span class="warn">不适合sub-20nm</span></td></tr>
+        <tr><td class="a">PL</td><td>光致发光·峰能<span class="n">≤Eg</span></td></tr>
+        <tr><td class="a">PLQY</td><td>量子效率·<span class="n">≤1</span>·不校正<span class="warn">反序</span></td></tr>
+        <tr><td class="a">PSAR</td><td>旋转检偏·信号<span class="n">2Ω</span></td></tr>
+        <tr><td class="a">PSCAR</td><td>旋转补偿·信号<span class="n">4Ω</span></td></tr>
+        <tr><td class="a">PTCDA</td><td>分子隙≈2.54eV（对比CuPc 0.7）</td></tr>
+        <tr><td class="a">PZT</td><td>压电陶瓷·迟滞/蠕变/串扰</td></tr>
+        <tr><td class="a">QE</td><td>量子效率·随波长变长而<span class="n">降</span></td></tr>
+        <tr><td class="a">SE</td><td>二次电子<span class="n">&lt;50eV(峰2–5)</span>·形貌·亮≠Z</td></tr>
+        <tr><td class="a">SEM</td><td>扫描电镜·1–5nm·需真空</td></tr>
+        <tr><td class="a">SERS</td><td>表面增强拉曼·Au/Ag粗糙面</td></tr>
+        <tr><td class="a">SIMS</td><td>二次离子·顶<span class="n">1–5nm</span>·测Li</td></tr>
+        <tr><td class="a">SNR</td><td>信噪比∝√(驻留时间)</td></tr>
+        <tr><td class="a">SPM</td><td>扫描探针·STM/AFM上位</td></tr>
+        <tr><td class="a">STEM</td><td>扫描透射·会聚探针逐点</td></tr>
+        <tr><td class="a">STM</td><td>隧穿·<span class="warn">必须导电</span>·I(d)<span class="n">单调</span></td></tr>
+        <tr><td class="a">STS</td><td>隧道谱·dI/dV·<span class="n">关反馈</span></td></tr>
+        <tr><td class="a">TEM</td><td>透射·&lt;0.1nm·须薄样</td></tr>
+        <tr><td class="a">UHV</td><td>超高真空·XPS/UPS<span class="warn">必须</span></td></tr>
+        <tr><td class="a">UPS</td><td>紫外光电子·只测占据态⇒<span class="n">Eg≈2Δ</span></td></tr>
+        <tr><td class="a">VASE</td><td>变角光谱椭偏·多角冗余</td></tr>
+        <tr><td class="a">VBM</td><td>价带顶=UPS谱"边的起点"</td></tr>
+        <tr><td class="a">WD</td><td>工作距离·影响景深/分辨</td></tr>
+        <tr><td class="a">XPS</td><td>光电子·&lt;10nm·<span class="warn">横轴反向</span></td></tr>
+        <tr><td class="a">XRD</td><td>物相/晶格/应变/织构</td></tr>
+        <tr><td class="a">YAG</td><td>Nd:YAG 1064nm·荧光最低信号最弱</td></tr>
+        <tr><td class="a">Ga/Xe<br>He/Ne</td><td>Ga=常规；Xe=大块快；He/Ne=精细低损伤</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="b">2'　关键数值 · 探针与光子</h2>
+      <table class="kv">
+        <tr><td class="k">STM</td><td>I∝Vb·e^(−2κd)；κ=0.512√Φ Å⁻¹；<span class="n">1Å→~7.7×</span>(Φ=4eV)、0.1Å→20%、<span class="n">0.01Å→2%</span></td></tr>
+        <tr><td class="k">STM量程</td><td>0.01–50nA；间距稳定0.01Å；Cu/Cu(111) 势垒<span class="n">39.6±1.1meV</span></td></tr>
+        <tr><td class="k">AFM</td><td>力pN–nN；非接触<span class="n">振幅&lt;10nm/200kHz</span>；轻敲&gt;20nm/1–5nm</td></tr>
+        <tr><td class="k">悬臂</td><td>125–225×40×4–8μm；190–300kHz；40–48N/m；<span class="n">Z0.1nm/XY1–3nm</span></td></tr>
+        <tr><td class="k">XPS源</td><td>Mg Kα <span class="n">1253.6</span>／Al Kα <span class="n">1486.6</span>eV（差233eV）</td></tr>
+        <tr><td class="k">XPS真空</td><td>&lt;10⁻⁹torr≈<span class="n">1.33×10⁻⁷Pa</span>；采样<span class="n">&lt;10nm</span>（IMFP 0.5–3nm）</td></tr>
+        <tr><td class="k">常见BE</td><td>C1s 285｜N1s 400｜O1s 530｜Si2p 99｜Si2s 150 eV</td></tr>
+        <tr><td class="k">UPS</td><td>He I <span class="n">21.2</span>／He II <span class="n">40.8</span>eV；CuPc 0.7/PTCDA 2.54eV</td></tr>
+        <tr><td class="k">椭偏</td><td>ρ=tanΨe^(iΔ)=rp/rs；β=2π/λ·d·n₁cosθ₁</td></tr>
+        <tr><td class="k">椭偏周期</td><td>d=λ/(2n₁cosθ₁)；632.8nm/70°/n=1.46→<span class="n">283nm</span></td></tr>
+        <tr><td class="k">入射角</td><td>半导体<span class="n">70–80°</span>；Δ≈0°/180°是<span class="warn">禁区</span></td></tr>
+        <tr><td class="k">IR</td><td>4000–400cm⁻¹；<span class="n">1μm=10⁴cm⁻¹</span>；3N−5/3N−6</td></tr>
+        <tr><td class="k">基团</td><td>羧酸O–H <span class="n">2500–3300宽强</span>；N–H <span class="n">3300–3500窄</span>；C=O 1690–1760</td></tr>
+        <tr><td class="k">拉曼</td><td>Ar⁺488/514.5｜HeNe632.8｜785/830｜Nd:YAG1064nm</td></tr>
+        <tr><td class="k">拉曼</td><td>共振增强<span class="n">10²–10⁶</span>；强度<span class="n">∝E²</span>；光斑~1μm</td></tr>
+        <tr><td class="k">PL</td><td>比色皿<span class="n">1–2mm</span>；kBT(300K)=<span class="n">26meV</span>；二维激子300–500meV</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="g">3　"最"字清单（极值题）</h2>
+      <ul>
+        <li>最亮电子源 <b>CFEG</b>，但<b>总探针电流最小</b>（要大电流选肖特基）</li>
+        <li>最常用离子源元素 <b>Ga</b>（低熔点/高亮度/动量匹配/室温）</li>
+        <li>最表面敏感电镜信号 <b>SE</b>(&lt;10nm)；更表面 <b>SIMS 1–5nm</b></li>
+        <li>最高分辨图案化 <b>EBL</b>（限制是胶+二次电子，<span class="warn">不是波长</span>）</li>
+        <li>最易损伤样品 <b>离子束成像</b>（一次扫描即可）</li>
+        <li>最强散射 <b>Rayleigh</b>（比拉曼强数个量级）</li>
+        <li>最宽吸收带 <b>羧酸O–H</b>；最标志红外峰 <b>C=O</b></li>
+        <li>最易毁窗片 <b>潮气</b>；最大拉曼干扰 <b>荧光</b></li>
+        <li>最干净激发 <b>1064nm</b>（荧光最低但信号最弱）</li>
+        <li>最适合水溶液 <b>拉曼</b>；红外怕水</li>
+        <li>唯一能"快"的STM模式 <b>恒高</b>；唯一必须导电 <b>STM</b></li>
+        <li>唯一必须UHV <b>XPS/UPS</b>；唯一判未知物相 <b>XRD</b></li>
+        <li>最易被误读的分辨率 <b>ptycho 39pm</b>（里程碑≠规格）</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2 class="g">3b　全技术一览（选型题）</h2>
+      <table class="kv">
+        <tr><th style="width:10mm">技术</th><th>分辨/输出</th><th>环境</th><th>样品</th></tr>
+        <tr><td class="k">光学</td><td>200–250nm</td><td>空气/液</td><td>无特殊，可活体</td></tr>
+        <tr><td class="k">SEM</td><td>1–5nm 形貌/成分/取向</td><td>真空/VP</td><td>固体干燥，绝缘镀膜</td></tr>
+        <tr><td class="k">TEM</td><td>&lt;0.1nm 内部结构</td><td>高真空</td><td>薄片&lt;100nm</td></tr>
+        <tr><td class="k">STM</td><td>原子级 形貌+LDOS</td><td>空气/液/UHV</td><td><b>必须导电</b></td></tr>
+        <tr><td class="k">AFM</td><td>Z0.1/XY1–3nm 三维</td><td>空气/液/真空</td><td>任意表面</td></tr>
+        <tr><td class="k">XPS</td><td>元素+化学态</td><td><b>必须UHV</b></td><td>表面洁净</td></tr>
+        <tr><td class="k">XRD</td><td>物相/晶格/应变</td><td>常压</td><td>粉末/块体/薄膜</td></tr>
+        <tr><td class="k">椭偏</td><td>厚度/n/k（需建模）</td><td>常压</td><td>薄膜、表面平整</td></tr>
+        <tr><td class="k">IR/Ram</td><td>官能团/振动</td><td>常压</td><td>水溶液选<b>Raman</b></td></tr>
+        <tr><td class="k">PLQY</td><td>发光效率</td><td>常压</td><td>溶液/薄膜</td></tr>
+      </table>
+    </div>
+
+    <div class="ft">MSPY5220 速查 · 正面（认词 / 数值 / 极值）</div>
+  </div>
+</div>
+
+<!-- ===================== 背面 ===================== -->
+<div class="page">
+  <div class="col">
+    <h1>MSPY5220 考场速查<span>背面｜易混 · 方向 · 公式 · 题干</span></h1>
+
+    <div class="box">
+      <h2 class="k">4　易混词对（选择题主战场）</h2>
+      <table class="kv">
+        <tr><td class="k">resolution / magnification</td><td>物理量有上限 / 几何量可无限（超限=空放大）</td></tr>
+        <tr><td class="k">escape depth / info depth / interaction volume</td><td>能逃出 / 实际测到 / 信号产生区（nm/nm/μm）</td></tr>
+        <tr><td class="k">contrast / brightness</td><td>两处强度差（能否分辨）/ 整体强弱（噪声）</td></tr>
+        <tr><td class="k">HAADF / ABF</td><td>Z^1.6–2 重原子亮 / Z^(1/3) 轻柱<b>暗</b></td></tr>
+        <tr><td class="k">Z-contrast / channeling contrast</td><td>反映<b>成分</b> / 反映<b>取向</b></td></tr>
+        <tr><td class="k">SE / BSE</td><td>形貌·表面·低能 / 成分·次表面·高能</td></tr>
+        <tr><td class="k">elastic / inelastic</td><td>只改方向(BSE·衍射) / 失能量(SE·X射线·声子)</td></tr>
+        <tr><td class="k">work function / binding energy</td><td>拿出材料的势垒Φ(定κ) / 束缚多紧BE(元素指纹)</td></tr>
+        <tr><td class="k">kinetic / binding energy</td><td>KE=hν−BE−Φ：<span class="warn">一升一降</span></td></tr>
+        <tr><td class="k">energy spread / energy resolution</td><td>源的ΔE固有 / 谱仪能分开多近</td></tr>
+        <tr><td class="k">absorbance / absorptance</td><td>A=log(I₀/I) 对数 / 1−10^(−A) 线性</td></tr>
+        <tr><td class="k">transmittance / absorbance</td><td>I/I₀ / 对数量，趋势相反</td></tr>
+        <tr><td class="k">IR / Raman active</td><td>偶极矩变化 / 极化率变化（中心对称<b>互斥</b>）</td></tr>
+        <tr><td class="k">Stokes / anti-Stokes</td><td>红移更强 / 蓝移更弱（可判荧光伪线）</td></tr>
+        <tr><td class="k">direct / indirect gap</td><td>边陡·能发光 / 需声子·边缓·Si不发光</td></tr>
+        <tr><td class="k">constant current / height</td><td>开反馈记Z / 关反馈记I（快但易撞）</td></tr>
+        <tr><td class="k">contact / non-contact</td><td>排斥区·快·粗糙样 / 吸引区·振幅&lt;10nm·分辨最高</td></tr>
+        <tr><td class="k">drift / creep / hysteresis</td><td>随时间漂 / 停住还在动 / 升降不重合</td></tr>
+        <tr><td class="k">charging / beam damage</td><td>电荷积累(可中和) / 材料改变(不可逆)</td></tr>
+        <tr><td class="k">camera constant / camera length</td><td>K=Rd(含λ) / L(几何)，K=Lλ</td></tr>
+        <tr><td class="k">Cauchy / Sellmeier</td><td>都只给n不含吸收；后者展开即前者</td></tr>
+        <tr><td class="k">Drude / Lorentz</td><td>自由载流子(红外) / 束缚电子谐振</td></tr>
+        <tr><td class="k">absolute / relative method</td><td>积分球直接数(无参考样) / 与已知Φ比</td></tr>
+        <tr><td class="k">pseudo-dielectric / dielectric</td><td>当单层反推表观值 / 真实材料参数</td></tr>
+        <tr><td class="k">sputter yield / SE yield</td><td>每离子打掉几原子 / 每电子激出几SE</td></tr>
+        <tr><td class="k">mono / spectroscopic ellipsometry</td><td>便宜快·未知量少 / 给色散与多层</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="k">4b　10 讲骨架（跨讲题）</h2>
+      <table class="kv">
+        <tr><td class="k">L01</td><td>换更短的波→衍射极限→电子光学四件套（源/像差/探针/扫描）</td></tr>
+        <tr><td class="k">L02</td><td>一束电子八种信号；FIB/EBL 把"看"改成"改"</td></tr>
+        <tr><td class="k">L03</td><td>穿薄样：两个面两个光阑→衍射定标→三类衬度→STEM</td></tr>
+        <tr><td class="k">L04</td><td>EELS 给价态；XRD 用同一布拉格换光源照块体</td></tr>
+        <tr><td class="k">L05</td><td>逐点测隧穿：指数律→必须导电→反馈方向唯一</td></tr>
+        <tr><td class="k">L06</td><td>改测力：非单调→三模式=锁在力曲线哪一段</td></tr>
+        <tr><td class="k">L07</td><td>测能量：XPS 元素/价态；UPS·ARPES 给能带</td></tr>
+        <tr><td class="k">L09</td><td>测偏振：只有 Ψ、Δ 是测的，其余全靠反演</td></tr>
+        <tr><td class="k">L10</td><td>测振动：IR/Raman 活性互补；荧光是头号敌人</td></tr>
+        <tr><td class="k">L11</td><td>测发光：PLQY 必须校正；带隙五法</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="box">
+      <h2 class="b">5　方向陷阱（最容易背反）</h2>
+      <ul>
+        <li><b>knock-on</b>：电压↑⇒<span class="warn">更严重</span>；<b>radiolysis</b>：电压↑⇒<span class="warn">减轻</span></li>
+        <li><b>2θ 与 d</b>：d↑⇒2θ<span class="warn">↓</span>（峰左移）</li>
+        <li><b>KE 与 BE</b>：BE↑⇒KE<span class="warn">↓</span></li>
+        <li><b>XPS 横轴</b>：结合能大在<b>左</b>（反向）</li>
+        <li><b>SE 产额</b>：常规段(&gt;5keV)束能↑⇒产额<span class="warn">↓</span>；δ(E)在0.3–1keV有峰</li>
+        <li><b>BSE</b>：随电压<span class="warn">不显著</span>变；随倾角<b>增</b></li>
+        <li><b>溅射产额</b>：随倾角<span class="warn">先升后降</span></li>
+        <li><b>EDS 薄样</b>：极薄时信号<span class="warn">反而弱</span></li>
+        <li><b>非接触"&lt;10nm"</b>=<b>振幅</b>；原子级横向分辨属<b>非接触</b></li>
+        <li><b>UPS</b>：只测占据态⇒Eg≈<span class="n">2Δ</span></li>
+        <li><b>Tauc</b>：直接γ=1/2画<b>平方</b>；间接γ=2画<b>开方</b></li>
+        <li><b>Elliott</b>：3D Eg−Ex/n²；2D 用(n−1/2)²且<span class="warn">符号翻转</span></li>
+        <li><b>离子 vs 电子</b>：离子作用<span class="warn">浅</span>(100–200Å)；电子深</li>
+        <li><b>He 起泡</b>：注入量&gt;去除量（不是参数没调好）</li>
+        <li><b>3eV</b>不是半导体/绝缘体硬边界</li>
+        <li><b>Cauchy/Sellmeier</b><span class="warn">不满足</span>KK</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2 class="g">6　公式速查</h2>
+      <table class="kv">
+        <tr><td class="k">Abbe</td><td>d=0.61λ/(n·sinα)=0.61λ/NA</td></tr>
+        <tr><td class="k">λe</td><td>λ=h/√(2m₀eV(1+eV/2m₀c²))</td></tr>
+        <tr><td class="k">像差/衍射</td><td>r_s∝C_sα³；r_c∝C_cα(ΔE/E)；δ≈0.61λ/α</td></tr>
+        <tr><td class="k">CTF</td><td>χ(q)=πλΔf·q²+(π/2)C_sλ³q⁴；T=E·sinχ</td></tr>
+        <tr><td class="k">探针</td><td>I_p=(π²/4)·β·α²·d_p²；SNR∝√t</td></tr>
+        <tr><td class="k">Bragg</td><td>2d sinθ=nλ（θ是与<b>晶面</b>夹角）</td></tr>
+        <tr><td class="k">衍射几何</td><td>R=L·tan2θ≈2Lθ；Rd=Lλ=K</td></tr>
+        <tr><td class="k">立方</td><td>R²∝(h²+k²+l²)/a²；cosφ=(h₁h₂+k₁k₂+l₁l₂)/√(N₁N₂)</td></tr>
+        <tr><td class="k">晶带</td><td>hu+kv+lw=0；B=g₁×g₂</td></tr>
+        <tr><td class="k">XRD源</td><td>λswl=1.2398×10⁴/V(Å)；I_K=Bi(V−V_K)^n</td></tr>
+        <tr><td class="k">吸收</td><td>I=I₀e^(−μ_l·x)；μ_m=Cλ³Z³</td></tr>
+        <tr><td class="k">峰移</td><td>Δd/d=−cotθ·Δθ</td></tr>
+        <tr><td class="k">隧穿</td><td>I∝V_b·e^(−2κd)；κ=√(2mΦ)/ħ</td></tr>
+        <tr><td class="k">EELS</td><td>t/Λ=ln(I_t/I₀)；dI/dV∝LDOS</td></tr>
+        <tr><td class="k">光电</td><td>KE=hν−BE−Φ</td></tr>
+        <tr><td class="k">ARPES</td><td>p∥=√(2mE_k)·sinθ</td></tr>
+        <tr><td class="k">椭偏</td><td>ρ=tanΨ·e^(iΔ)=r_p/r_s；tanθ_B=n₂/n₁</td></tr>
+        <tr><td class="k">相位厚度</td><td>β=2π/λ·d·n₁·cosθ₁；周期d=λ/(2n₁cosθ₁)</td></tr>
+        <tr><td class="k">振动</td><td>ν=(1/2π)√(k/μ)；μ=m₁m₂/(m₁+m₂)</td></tr>
+        <tr><td class="k">Tauc</td><td>(αhν)^(1/γ)∝(hν−E_g)；直接γ=1/2</td></tr>
+        <tr><td class="k">K–M</td><td>f(R∞)=(1−R∞)²/(2R∞)</td></tr>
+        <tr><td class="k">PLQY</td><td>Φ=k_r/(k_r+k_nr)=发射/吸收光子数</td></tr>
+        <tr><td class="k">换算</td><td>E(eV)=1240/λ(nm)；1μm=10⁴cm⁻¹</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="k">7　题干陷阱词 &amp; 三秒定位</h2>
+      <table class="kv">
+        <tr><td class="k">only/solely</td><td>绝对化，多半是错项</td></tr>
+        <tr><td class="k">always/never/all/none</td><td>同上；材料学几乎没有"永远"</td></tr>
+        <tr><td class="k">respectively</td><td>顺序题，前后对应不能错</td></tr>
+        <tr><td class="k">rather than / instead of</td><td>考"不是A而是B"，方向易读反</td></tr>
+        <tr><td class="k">at the expense of</td><td>问<b>代价</b>（每个优势配一个代价）</td></tr>
+        <tr><td class="k">primary reason / dominant</td><td>要根因，不是伴随现象</td></tr>
+        <tr><td class="k">EXCEPT / NOT correct</td><td>找唯一错项，先排三个确定的</td></tr>
+        <tr><td class="k">increases/decreases with</td><td>方向题：查第5节</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2 class="b">7b　单位与量级陷阱</h2>
+      <table class="kv">
+        <tr><td class="k">直径 vs 半径</td><td>量到直径要<b>先÷2</b> 再代 d=K/R</td></tr>
+        <tr><td class="k">θ vs 2θ</td><td>衍射几何用<b>2θ</b>；布拉格用 θ</td></tr>
+        <tr><td class="k">pm/nm/Å</td><td>1nm=<b>10Å</b>=1000pm</td></tr>
+        <tr><td class="k">cm⁻¹↔μm</td><td>1μm=<b>10⁴cm⁻¹</b>；4000cm⁻¹≈2.5μm</td></tr>
+        <tr><td class="k">torr/mbar/Pa</td><td>1torr≈1.33mbar≈<b>133Pa</b>（<b>不等价</b>）</td></tr>
+        <tr><td class="k">eV↔nm</td><td>E(eV)=<b>1240</b>/λ(nm)</td></tr>
+        <tr><td class="k">A vs 吸收率</td><td>A=log 对数；吸收率=<b>1−10^(−A)</b></td></tr>
+        <tr><td class="k">% vs 分数</td><td>PLQY 100%=1；报&gt;100% 必错</td></tr>
+      </table>
+      <div style="margin-top:0.7mm"><b>看到这些词→锁定技术：</b></div>
+      <ul style="margin-top:0.2mm">
+        <li><b>Z / atomic number / compositional</b> → BSE·HAADF</li>
+        <li><b>angle / aperture / zone axis / Kikuchi</b> → 衍射·EBSD</li>
+        <li><b>Ψ / Δ / polarization / Fresnel</b> → 椭偏（<span class="warn">不是</span>XPS）</li>
+        <li><b>loss / edge / ELNES / branching</b> → EELS</li>
+        <li><b>tunneling / feedback</b> → STM；<b>cantilever / force</b> → AFM</li>
+        <li><b>binding energy / chemical shift</b> → XPS</li>
+        <li><b>band gap / Tauc / PLQY</b> → 光学发光</li>
+        <li><b>wavenumber / bond</b> → IR·Raman（水溶液选Raman）</li>
+      </ul>
+    </div>
+
+    <div class="ft">MSPY5220 速查 · 背面（易混 / 方向 / 公式 / 题干）</div>
+  </div>
+</div>
+
+</body>
+</html>
